@@ -1,0 +1,87 @@
+[
+  {
+    "title": "KotCompass",
+    "subject": "custom",
+    "img": "chastity-cortijo-FJLoqqIsSHc-unsplash.jpg",
+    "text": "Een placeholder project met focus op maatwerk en end-to-end uitvoering.",
+    "tags": ["LARAVEL", "STRIPE", "MYSQL"]
+  },
+  {
+    "title": "Portscanner",
+    "subject": "maintenance",
+    "img": "steffen-lemmerzahl-XXanshmt5so-unsplash.jpg",
+    "text": "Een placeholder project rond onderhoud en technische nazorg.",
+    "tags": ["PYTHON", "TERMINAL"]
+  },
+  {
+    "title": "NASA Telemetry",
+    "subject": "interior",
+    "img": "chastity-cortijo-FJLoqqIsSHc-unsplash.jpg",
+    "text": "Een placeholder interieurproject met dashboard-achtige visualisatie.",
+    "tags": ["PHP", "DASHBOARD", "API"]
+  },
+  {
+    "title": "Weer App",
+    "subject": "kitchen",
+    "img": "steffen-lemmerzahl-XXanshmt5so-unsplash.jpg",
+    "text": "Een placeholder project met focus op keukeninrichting en UX.",
+    "tags": ["JAVASCRIPT", "WEATHER API"]
+  },
+  {
+    "title": "Project Delta",
+    "subject": "bathroom",
+    "img": "chastity-cortijo-FJLoqqIsSHc-unsplash.jpg",
+    "text": "Een badkamerproject met strakke planning en premium afwerking.",
+    "tags": ["RENOVATIE", "BADKAMER"]
+  },
+  {
+    "title": "Project Nova",
+    "subject": "tilework",
+    "img": "steffen-lemmerzahl-XXanshmt5so-unsplash.jpg",
+    "text": "Tegelwerkproject met aandacht voor details en duurzame materialen.",
+    "tags": ["TEGELS", "AFWERKING"]
+  },
+  {
+    "title": "Project Orion",
+    "subject": "maintenance",
+    "img": "chastity-cortijo-FJLoqqIsSHc-unsplash.jpg",
+    "text": "Onderhoudstraject met periodieke service en kwaliteitscontrole.",
+    "tags": ["ONDERHOUD", "SERVICE"]
+  },
+  {
+    "title": "Project Atlas",
+    "subject": "custom",
+    "img": "steffen-lemmerzahl-XXanshmt5so-unsplash.jpg",
+    "text": "Maatwerk interieurproject met unieke indeling en afwerking.",
+    "tags": ["MAATWERK", "INTERIEUR"]
+  },
+  {
+    "title": "Project Horizon",
+    "subject": "kitchen",
+    "img": "chastity-cortijo-FJLoqqIsSHc-unsplash.jpg",
+    "text": "Keukenrenovatie met moderne lijnen en praktische opbergoplossingen.",
+    "tags": ["KEUKEN", "DESIGN"]
+  },
+  {
+    "title": "Project Apex",
+    "subject": "bathroom",
+    "img": "steffen-lemmerzahl-XXanshmt5so-unsplash.jpg",
+    "text": "Badkamertransformatie met focus op comfort en onderhoudsgemak.",
+    "tags": ["SANITAIR", "RENOVATIE"]
+  },
+  {
+    "title": "Project Lumina",
+    "subject": "interior",
+    "img": "chastity-cortijo-FJLoqqIsSHc-unsplash.jpg",
+    "text": "Interieurupdate met lichtere materialen en functionele zones.",
+    "tags": ["INTERIEUR", "STYLING"]
+  },
+  {
+    "title": "Project Forma",
+    "subject": "tilework",
+    "img": "steffen-lemmerzahl-XXanshmt5so-unsplash.jpg",
+    "text": "Tegel- en voegwerk als kern van een strakke renovatieplanning.",
+    "tags": ["TEGELWERK", "RENOVATIE"]
+  }
+  
+]
